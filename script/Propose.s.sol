@@ -37,7 +37,7 @@ contract ProposeBoxChange is Script {
 
         // New implementation
 
-        console.log("Proposing upgrade to Box_2 at:", address(newBox));
+        // console.log("Proposing upgrade to Box_2 at:", address(newBox));
 
         // Encode upgrade function call
         bytes memory encodedFunctionCall = abi.encodeWithSignature(
@@ -65,7 +65,7 @@ contract ProposeBoxChange is Script {
             PROPOSAL_DESCRIPTION
         );
 
-        console.log("Proposal created with ID:", proposalId);
+        console.log("Proposal ID:", proposalId);
 
         vm.stopBroadcast();
         return proposalId;
