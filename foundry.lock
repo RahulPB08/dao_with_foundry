@@ -16,5 +16,11 @@
       "name": "v4.9.3",
       "rev": "fd81a96f01cc42ef1c9a5399364968d0e07e9e90"
     }
+  },
+  "lib/openzeppelin-contracts-upgradeable": {
+    "tag": {
+      "name": "v5.4.0",
+      "rev": "e725abddf1e01cf05ace496e950fc8e243cc7cab"
+    }
   }
 }
